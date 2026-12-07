@@ -16,7 +16,7 @@ The features and differences of this package are described in [API documentation
 
 ## Requirements
 
-* Django == 5.2.13
+* Django == 5.2.20
 * djangorestframework == 3.18.3
 * mongoengine == 0.29.1
 * blinker == 1.* (for mongoengine referencefields to work)
