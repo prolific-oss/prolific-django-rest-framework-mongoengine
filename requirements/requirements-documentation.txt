@@ -1,3 +1,4 @@
 # MkDocs to build our documentation.
 mkdocs==1.3.0
 sphinx
+docutils==0.23.2
